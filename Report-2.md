@@ -23,14 +23,14 @@
   * Give the user a way to influence landing schedule
   * Give the user a way to control individual plane
 
-* ### Airport class
-  * Improve scheduling algorithm if possible
-  * Possibly add some graphics for airport
-
 * ### Airplane class
   * Make planes actually look like planes
   * Make planes avoid collisions when possible
   * Give each plane a preferred landing time frame
+
+* ### Airport class
+  * Improve scheduling algorithm if possible
+  * Possibly add some graphics for airport
 
 # **Current state**
 ![Screenshot2](https://github.com/MATF-RS19/RS013-flight-control/blob/master/FlightControl/Screens/screen2.jpeg)
