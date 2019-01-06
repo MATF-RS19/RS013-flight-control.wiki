@@ -21,12 +21,12 @@
   * Give the user a way to control landing schedule
   * Give the user a way to control flight routes (to prevent collisions)
 
-* ### Airport class
-  * Update schedule method to better organize the planes
-
 * ### Airplane class
   * Make planes avoid collisions if possible
   * Give each plane a preferred landing time frame
+
+* ### Airport class
+  * Update schedule method to better organize the planes
 
 # **Current state**
 ![Screenshot1](https://github.com/MATF-RS19/RS013-flight-control/blob/master/FlightControl/Screens/screen1.png)
